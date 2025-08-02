@@ -1,0 +1,88 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Django database and migrations
+*.sqlite3
+db.sqlite3
+*.db
+*.log
+*.pot
+*.pyc
+*.pyo
+
+# Django migrations (optional if you want clean VCS)
+*/migrations/__pycache__/
+*/migrations/*.py[cod]
+*/migrations/*.py~
+
+# Environment variables
+.env
+.env.*
+
+# Log files
+*.log
+debug.log
+
+# VSCode / PyCharm
+.vscode/
+.idea/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Coverage / testing
+htmlcov/
+.coverage
+.tox/
+.nox/
+.cache/
+pytest_cache/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# pip-related
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Node/npm (if frontend is added)
+node_modules/
+npm-debug.log
+dist/
+build/
+
+# Docker
+*.pid
+*.tar
+*.bak
+
+# Editor backup files
+*~
+*.swp
+*.swo
+
+# Ignore README files
+README*
+readme*
+
+# Ignore test files
+tests/
+test_*.py
+*_test.py
+
+# Ignore documentation files
+*.doc
+*.docx
+*.pdf
+*.odt
+*.rtf
